@@ -1,0 +1,9 @@
+id: stone_miner
+
+name: Stone Miner
+
+type: Break Stone
+
+goal: 100
+
+reward: 50
